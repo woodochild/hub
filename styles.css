@@ -163,6 +163,10 @@ a {
   border: 0;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 /* Container */
 .shell {
   width: 100%;
@@ -380,6 +384,14 @@ a {
   outline: none;
   border-color: var(--accent);
   box-shadow: 0 0 0 3px var(--accent-ring);
+}
+
+.search-input::-webkit-search-decoration,
+.search-input::-webkit-search-cancel-button,
+.search-input::-webkit-search-results-button,
+.search-input::-webkit-search-results-decoration {
+  -webkit-appearance: none;
+  appearance: none;
 }
 
 .search-kbd {
