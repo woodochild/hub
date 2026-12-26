@@ -1,0 +1,17 @@
+{
+  "name": "Woodochild 工具工作台",
+  "short_name": "工具工作台",
+  "description": "一站式快速開啟所有個人 GitHub Pages 網頁應用與工具",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F6F5F1",
+  "theme_color": "#0F766E",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
